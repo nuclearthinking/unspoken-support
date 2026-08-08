@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Политика конфиденциальности расширения-компаньона Unspoken.">
+    <meta name="theme-color" content="#07101f">
+    <title>Политика конфиденциальности — Unspoken</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body class="policy-page">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Unspoken — главная">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Unspoken</span>
+      </a>
+      <nav aria-label="Навигация политики">
+        <a href="#russian">RU</a>
+        <a href="#english">EN</a>
+      </nav>
+    </header>
+
+    <main class="policy-shell">
+      <header class="policy-heading">
+        <p class="eyebrow">Privacy policy</p>
+        <h1>Приватность — часть архитектуры.</h1>
+        <p>Дата вступления в силу: 9 августа 2026 года</p>
+      </header>
+
+      <article class="policy" id="russian" lang="ru">
+        <h2>Политика конфиденциальности расширения-компаньона Unspoken</h2>
+        <p>Unspoken — локальное приложение для записи встреч на macOS. Расширение Chrome запускает и останавливает локальную запись и передаёт приложению метаданные поддерживаемых страниц встреч. Расширение не загружает данные в интернет, не использует аналитику или рекламу и не обращается к облачному сервису.</p>
+
+        <h3>Какие данные обрабатываются</h3>
+        <p>На <code>talk.kontur.ru</code>, <code>talk.selectel.org</code> и <code>meet.selectel.org</code> расширение может обрабатывать:</p>
+        <ul>
+          <li>платформу, идентификатор комнаты и адрес страницы без query-параметров и фрагмента;</li>
+          <li>видимые на странице имена и идентификаторы участников;</li>
+          <li>активность говорящих и состояние локального микрофона;</li>
+          <li>точки синхронизации часов браузера и статистику аудиодорожек WebRTC, необходимую для сопоставления активности с участником, когда платформа предоставляет достаточно информации;</li>
+          <li>команды записи, состояние, предупреждения и идентификаторы, которыми расширение обменивается с приложением Unspoken для macOS.</li>
+        </ul>
+        <p>Расширение не получает PCM микрофона или системного звука, изображение экрана, видео, пароли, cookies, сообщения чата, query-параметры или фрагменты адресов встреч.</p>
+
+        <h3>Для чего используются данные</h3>
+        <p>Данные используются только для управления записью, явно запрошенной пользователем, и добавления к ней времени, участников и машинных метаданных активности говорящих. Браузерная активность не выдаётся за проверенную человеком разметку.</p>
+
+        <h3>Локальная связь и хранение</h3>
+        <p>Расширение общается только с установленным на этом же Mac приложением Unspoken через Chrome Native Messaging host <code>com.unspoken.native</code> и не выполняет собственных сетевых запросов. В локальном хранилище Chrome временно остаются неподтверждённые события и идентификаторы, необходимые для восстановления активной записи после перезапуска service worker. Подтверждённые события удаляются из очереди.</p>
+        <p>Приложение macOS хранит пакеты записей на Mac, пока пользователь сам их не удалит. Удаление расширения очищает его локальное хранилище Chrome, но не удаляет записи, принадлежащие приложению macOS.</p>
+
+        <h3>Передача и продажа</h3>
+        <p>Unspoken не продаёт и не передаёт данные разработчику, рекламным или аналитическим сервисам, брокерам данных и другим третьим лицам. Данные остаются на устройстве пользователя.</p>
+
+        <h3>Контроль пользователя</h3>
+        <p>Запись начинается только после явного действия в popup расширения. Остановить её можно из popup или приложения macOS. Пользователь может удалить расширение в любой момент и удалить локальные записи через Finder.</p>
+
+        <h3>Контакты</h3>
+        <p><a href="mailto:v4083845@gmail.com">v4083845@gmail.com</a></p>
+      </article>
+
+      <article class="policy" id="english" lang="en">
+        <h2>Unspoken Companion Extension Privacy Policy</h2>
+        <p>Unspoken is a local-first macOS meeting recorder. Its Chrome extension is a companion that starts and stops the local recorder and supplies meeting metadata from supported meeting pages. The extension does not upload data, use analytics or advertising, or communicate with a cloud service.</p>
+
+        <h3>Data handled by the extension</h3>
+        <p>On <code>talk.kontur.ru</code>, <code>talk.selectel.org</code>, and <code>meet.selectel.org</code>, the extension may process:</p>
+        <ul>
+          <li>the meeting provider, room identifier, and page URL without query parameters or fragments;</li>
+          <li>participant display names and provider identifiers visible on the meeting page;</li>
+          <li>active-speaker and local-microphone state;</li>
+          <li>browser clock synchronization points and WebRTC audio-track statistics used to associate activity with a participant where the meeting platform exposes enough information;</li>
+          <li>recording commands, status, warnings, and identifiers exchanged with the Unspoken macOS app.</li>
+        </ul>
+        <p>The extension does not receive microphone PCM, system-audio PCM, screen pixels, video, passwords, cookies, chat messages, or the query and fragment portions of meeting URLs.</p>
+
+        <h3>How data is used</h3>
+        <p>This data is used only to control a recording requested by the user and to attach timing, participant, and machine-derived speaker-activity metadata to that recording. Browser-derived activity is machine metadata and is not presented as human-validated data.</p>
+
+        <h3>Local communication and storage</h3>
+        <p>The extension communicates only with the locally installed Unspoken macOS app through Chrome Native Messaging host <code>com.unspoken.native</code>. It does not make network requests of its own. Chrome local storage temporarily keeps unacknowledged event batches and the identifiers needed to recover an active recording after an extension service worker restart. Acknowledged events are removed from the pending queue.</p>
+        <p>The macOS app stores recording packages on the user's Mac until the user deletes them. Removing the extension clears its Chrome-managed local storage; it does not delete recording packages owned by the macOS app.</p>
+
+        <h3>Sharing and sale</h3>
+        <p>Unspoken does not sell, rent, share, or transfer extension data to the developer, advertisers, analytics providers, data brokers, or other third parties. Data remains on the user's device.</p>
+
+        <h3>User control</h3>
+        <p>Recording starts only after an explicit action in the extension popup. It can be stopped from either the popup or the macOS app. Users can remove the extension at any time and can delete local recordings in Finder.</p>
+
+        <h3>Contact</h3>
+        <p><a href="mailto:v4083845@gmail.com">v4083845@gmail.com</a></p>
+      </article>
+    </main>
+
+    <footer>
+      <a href="./">← На главную</a>
+      <span>© 2026 Unspoken</span>
+    </footer>
+  </body>
+</html>
